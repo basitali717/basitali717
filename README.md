@@ -14,7 +14,7 @@
 - 💬 Ask me about AWS, Terraform, TypeScript, backend systems, and SQL/NoSQL databases.
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JeremySDavis&theme=gitdimmed&column=3" />
+  <img src="https://github-profile-trophy.vercel.app/?username=&theme=gitdimmed&column=3" />
 </p>
 
 &emsp;
@@ -96,20 +96,20 @@
 
 ### 💻 Profile Stats
 
-<img alt="JeremySDavis's Github Stats" src="https://github-readme-stats.vercel.app/api/?username=JeremySDavis&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/><img alt="JeremySDavis's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeremySDavis&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
+<img alt="techfultrender's Github Stats" src="https://github-readme-stats.vercel.app/api/?username=techfultrender&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/><img alt="techfultrender's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techfultrender&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
 
 -->
 
 ### 🔥 Streak Stats
 
-![JeremySDavis's GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=JeremySDavis&theme=tokyonight)
+![techfultrender's GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=techfultrender&theme=tokyonight)
 
 ### 📊 Contribution Stats
 
-<img alt="JeremySDavis's Activity Graph" src="https://github-readme-activity-graph.cyclic.app/graph/?username=JeremySDavis&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
+<img alt="techfultrender's Activity Graph" src="https://github-readme-activity-graph.cyclic.app/graph/?username=techfultrender&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
 
 <p align="center"> 
 
-<img src="https://komarev.com/ghpvc/?username=JeremySDavis" alt="JeremySDavis's Profile View Counter"/>
+<img src="https://komarev.com/ghpvc/?username=techfultrender" alt="techfultrender's Profile View Counter"/>
 
 </p>
