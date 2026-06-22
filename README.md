@@ -14,7 +14,7 @@
 - 💬 Ask me about AWS, Terraform, TypeScript, backend systems, and SQL/NoSQL databases.
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=&theme=gitdimmed&column=3" />
+  <img src="https://github-profile-trophy.vercel.app/?username=basitali717&theme=gitdimmed&column=3" />
 </p>
 
 &emsp;
@@ -96,20 +96,20 @@
 
 ### 💻 Profile Stats
 
-<img alt="techfultrender's Github Stats" src="https://github-readme-stats.vercel.app/api/?username=techfultrender&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/><img alt="techfultrender's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techfultrender&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
+<img alt="basitali717's Github Stats" src="https://github-readme-stats.vercel.app/api/?username=basitali717&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/><img alt="basitali717's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=basitali717&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
 
 -->
 
 ### 🔥 Streak Stats
 
-![techfultrender's GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=techfultrender&theme=tokyonight)
+![basitali717's GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=basitali717&theme=tokyonight)
 
 ### 📊 Contribution Stats
 
-<img alt="techfultrender's Activity Graph" src="https://github-readme-activity-graph.cyclic.app/graph/?username=techfultrender&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
+<img alt="basitali717's Activity Graph" src="https://github-readme-activity-graph.cyclic.app/graph/?username=basitali717&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
 
 <p align="center"> 
 
-<img src="https://komarev.com/ghpvc/?username=techfultrender" alt="techfultrender's Profile View Counter"/>
+<img src="https://komarev.com/ghpvc/?username=basitali717" alt="basitali717's Profile View Counter"/>
 
 </p>
